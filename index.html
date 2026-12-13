@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bloxxcraft</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2215%22 fill=%22%2365c96b%22/><text x=%2250%22 y=%2272%22 text-anchor=%22middle%22 font-size=%2260%22 fill=%22white%22> B</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="menu" class="menu">
+      <div class="logo">
+        <span class="logo-block">B</span>
+        <div>
+          <h1>BLOXXCRAFT</h1>
+          <p>WORLD 01</p>
+        </div>
+      </div>
+      <div class="menu-card">
+        <label for="name">PLAYER NAME</label>
+        <input id="name" maxlength="16" value="Player" autocomplete="off" />
+        <button id="play">PLAY NOW</button>
+      </div>
+      <p class="hint">WASD to move · Mouse to look · Left/Right click to mine/build · 1-5 to change block</p>
+    </div>
+
+    <div id="hud" class="hud hidden">
+      <div id="crosshair">+</div>
+      <div id="status">
+        <div id="player-name"></div>
+        <div class="hearts">♥ ♥ ♥ ♥ ♥</div>
+      </div>
+      <div id="hotbar"></div>
+      <canvas id="map" width="140" height="140"></canvas>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>

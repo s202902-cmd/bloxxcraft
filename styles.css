@@ -1,0 +1,198 @@
+:root {
+  color-scheme: dark;
+  font-family: Nunito, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #79c7ff;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.hidden { display: none !important; }
+
+.menu {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 24px;
+  text-align: center;
+  background:
+    linear-gradient(180deg, rgba(93, 183, 240, .3), rgba(32, 96, 56, .55)),
+    repeating-linear-gradient(45deg, transparent 0 38px, rgba(255,255,255,.025) 38px 76px);
+  backdrop-filter: blur(2px);
+}
+
+.menu.hidden { display: none; }
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: white;
+  filter: drop-shadow(0 5px 0 rgba(24, 62, 42, .7));
+}
+
+.logo-block {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  border: 5px solid white;
+  border-radius: 14px;
+  background: #65c96b;
+  box-shadow: inset -10px -10px 0 #3d9d4a, inset 8px 8px 0 #99e68e;
+  font: 54px/1 "Black Ops One", sans-serif;
+  transform: rotate(-4deg);
+}
+
+.logo h1 {
+  margin: 0;
+  font: 48px/1 "Black Ops One", sans-serif;
+  letter-spacing: 2px;
+  -webkit-text-stroke: 2px #315b38;
+}
+
+.logo p {
+  margin: 7px 0 0;
+  color: #dff8c7;
+  font-size: 13px;
+  letter-spacing: 7px;
+}
+
+.menu-card {
+  width: 360px;
+  margin: 0 auto;
+  padding: 22px;
+  border: 3px solid rgba(255,255,255,.9);
+  border-radius: 14px;
+  background: rgba(28, 67, 48, .78);
+  box-shadow: 0 10px 30px rgba(21, 52, 35, .35);
+}
+
+.menu-card label {
+  display: block;
+  margin-bottom: 8px;
+  color: #e9ffdc;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-align: left;
+}
+
+.menu-card input {
+  width: 100%;
+  height: 48px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 14px;
+  background: white;
+  color: #183426;
+  font: 900 18px Nunito, sans-serif;
+  outline: none;
+}
+
+.menu-card button {
+  width: 100%;
+  height: 54px;
+  margin-top: 12px;
+  border: 3px solid #a9ed76;
+  border-radius: 8px;
+  background: #63b84b;
+  color: white;
+  box-shadow: inset 0 -7px 0 #46973d;
+  font: 900 20px Nunito, sans-serif;
+  cursor: pointer;
+  text-shadow: 0 2px 0 #3f7535;
+}
+
+.menu-card button:hover { background: #72cc55; transform: translateY(-1px); }
+.menu-card button:active { transform: translateY(3px); box-shadow: inset 0 -3px 0 #46973d; }
+
+.hint {
+  margin: 0;
+  color: white;
+  font-size: 13px;
+  text-shadow: 0 2px 3px #315b38;
+}
+
+.hud { position: fixed; inset: 0; pointer-events: none; }
+
+#crosshair {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  color: white;
+  font: 900 28px/1 monospace;
+  transform: translate(-50%, -50%);
+  text-shadow: 0 1px 2px #000;
+}
+
+#status {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  color: white;
+  text-shadow: 0 2px 3px #000;
+  font-weight: 900;
+}
+
+.hearts { color: #ff5d62; font-size: 20px; letter-spacing: 2px; }
+
+#hotbar {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  display: flex;
+  gap: 5px;
+  transform: translateX(-50%);
+}
+
+.slot {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border: 3px solid rgba(255,255,255,.85);
+  border-radius: 7px;
+  background: rgba(18, 31, 25, .72);
+  color: white;
+  font-size: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,.25);
+}
+
+.slot.active {
+  border-color: #ffe66d;
+  background: rgba(255, 230, 109, .25);
+  transform: translateY(-5px);
+}
+
+.swatch {
+  width: 30px;
+  height: 30px;
+  border: 2px solid rgba(255,255,255,.7);
+  box-shadow: inset -5px -5px 0 rgba(0,0,0,.14);
+}
+
+#map {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  width: 140px;
+  height: 140px;
+  border: 3px solid rgba(255,255,255,.8);
+  border-radius: 50%;
+  background: rgba(30,70,45,.8);
+}
